@@ -25,3 +25,7 @@
 !binary/
 !binary/binrhythm.csd
 
+
+# Allow feedback folder
+!feedback/
+!feedback/jaapvink1_csd7.csd
