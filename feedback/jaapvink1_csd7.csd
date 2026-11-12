@@ -28,8 +28,8 @@ instr main
 
   ;; feedback signals: read here, written at the end of the instrument,
   ;; so the loop runs with a delay of one k-cycle (ksmps samples)
-  fb1:a = init(random:i(0.5, 1))
-  fb2:a = init(random:i(0.5, 1))
+  fb1:a = init:a(random:i(0.5, 1))
+  fb2:a = init:a(random:i(0.5, 1))
 
   ;; delay
   delin:a = sum(fb1, fb2)
