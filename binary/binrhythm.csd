@@ -104,15 +104,15 @@ instr 101
   icps random 100, 2000
   ifn = 0
   imeth = 5 ;;weighted averaging. As method 1, with iparm1 weighting the current sample (the status quo) and iparm2 weighting the previous adjacent one. iparm1 + iparm2 must be <= 1.
-  iparm1 = 0.1
-  iparm2 = 0.1
+  iparm1 = random(0, 0.49)
+  iparm2 = random(0.1, 0.5)
   apluck pluck iamp, ifreq, icps, ifn, imeth , iparm1 , iparm2
   a1, a2 pan2 apluck, random:i(0, 1)
   outs a1, a2
 
   isend = 0.05
   if ifreq < (random:i(100,200)) then
-    isend = 0.3
+    isend = random(0.1, 0.25)
     prints "\t reverb ..."
   endif
 

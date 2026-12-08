@@ -25,8 +25,8 @@ endop
 
 instr 1
 
-  itrigf = 5
-  kmin = 110
+  itrigf = 5 
+  kmin = 110 * (randomi:k(2^(-1/24), 2^(1/24), 3)) ; small deviation +/- 1/4-Tone 
   kmax = 330
   iwave = 1;; 1 - triangles; 4 - saw-tooth
   klfof = round(randomh:k(1, 4, 1))
