@@ -7,6 +7,8 @@
 
 ;===========================================================
 ; bitcrusher.csd
+; Author: Luís Antunes Pena
+; http://luisantunespena.eu
 ;
 ; A bit crusher with live-controlled feedback, randomly
 ; moving resonant low-pass filters, feedback delays and a
