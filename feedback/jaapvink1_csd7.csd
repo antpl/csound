@@ -38,7 +38,7 @@ instr main
   delayw(delin)
 
   ;; ring modulation
-  carrier:a = poscil(1, 200)
+  carrier:a = poscil(1, 7)
   ringmod:a = carrier * delayed
 
   ;; reverb
@@ -143,8 +143,6 @@ endin
 instr recording
 
   ktime timeinsts
-;;  prints "\n\n\t recording to file "
-  
   
   Sname = "rec_"
   Sdate dates
@@ -160,8 +158,7 @@ instr recording
   iformat = 8 ;;- 24-bit integers with a header (see iformat=2).;;;0; - 32-bit floating point samples without header (binary PCM multichannel file)
   gSlastrec = Sfilename
   ;; confirm immediately
-  prints("\n\t recording to file: %s\n", Sfilename)
-  prints "\n"
+  prints("\n\t recording to file: %s", Sfilename)
 
   ain1, ain2 monitor
   
@@ -173,7 +170,7 @@ instr recording
 
   ;printks " (%d:%d)", 1, kmin, ksec
 
-  ktmin = floor(ktime/30)
+  ktmin = floor(ktime/2)
   knewline changed2 ktmin
   printf "\r\t recording to file: ", knewline
   printf Sfilename, knewline
