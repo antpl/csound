@@ -69,28 +69,14 @@ instr bitcrusher
   ;; sense reads keys typed in the terminal: res is the ASCII
   ;; code (48 = "0" ... 57 = "9"), down is 1 on a key press.
   ;; feed keeps its value until another number key is pressed.
+  ;; feeds holds the feedback amount for each key: the digit
+  ;; (res - 48) is used as the index. Edit the values freely.
+  ;; Other keys are ignored.
+  feeds:i[] = fillarray(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9)
   feed:k = init(0)
   res:k, down:k = sense()
-  if (down == 1 && res == 48) then
-    feed = 0
-  elseif  (down == 1 && res == 49) then
-    feed = 0.1
-  elseif  (down == 1 && res == 50) then
-    feed = 0.2
-  elseif  (down == 1 && res == 51) then
-    feed = 0.3
-  elseif  (down == 1 && res == 52) then
-    feed = 0.4
-  elseif  (down == 1 && res == 53) then
-    feed = 0.5
-  elseif  (down == 1 && res == 54) then
-    feed = 0.6
-  elseif  (down == 1 && res == 55) then
-    feed = 0.7
-  elseif  (down == 1 && res == 56) then
-    feed = 0.8
-  elseif  (down == 1 && res == 57) then
-    feed = 0.9
+  if down == 1 && res >= 48 && res <= 57 then
+    feed = feeds[res - 48]
   endif
 
   ;;sound source --------------------------------------------
@@ -191,7 +177,6 @@ instr bitcrusher
   rsend:k = randomi:k(0, 1, 0.666)
   rev1 += lpf1 * rsend     + del1 * (1-dsend)
   rev2 += lpf2 * (1-rsend) + del2 * dsend
-
 
 endin
 
