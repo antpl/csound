@@ -16,19 +16,23 @@
 !physicalmodel/karplusstrong_mikelson.csd
 !physicalmodel/vibes_example.csd
 !physicalmodel/mel_vertical.csd
+!physicalmodel/README.md
 
 # Allow fof folder
 !fof/
 !fof/fof_chaos.csd
+!fof/README.md
 
 # Allow binary folder
 !binary/
 !binary/binrhythm.csd
+!binary/README.md
 
 
 # Allow feedback folder
 !feedback/
 !feedback/jaapvink1_csd7.csd
+!feedback/README.md
 
 # Allow additive folder
 !additive/
@@ -38,3 +42,15 @@
 !additive/additive_synthesis2.csd
 !additive/additive_synthesis3.csd
 !additive/additive_synthesis4.csd
+
+# Allow bitcrusher folder
+!bitcrusher/
+!bitcrusher.csd
+!bitcrusher_cabbage.csd
+!bitcrusher/README.md
+
+
+# Allow bitcrusher folder
+!utilities/
+!utilities/linesamplehold.csd
+!utilities/README.md
