@@ -29,3 +29,12 @@
 # Allow feedback folder
 !feedback/
 !feedback/jaapvink1_csd7.csd
+
+# Allow additive folder
+!additive/
+!additive/README.md
+!additive/simpleloop.csd
+!additive/additive_synthesis1.csd
+!additive/additive_synthesis2.csd
+!additive/additive_synthesis3.csd
+!additive/additive_synthesis4.csd
