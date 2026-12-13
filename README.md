@@ -4,15 +4,19 @@ A collection of Csound instruments and experiments. The main focus of this repos
 
 ## Contents
 
+- [additive](additive/) - Additive synthesis examples, built for teaching
 - [samples](samples/) - Sample-based instruments and buffer experiments
 - [physicalmodel](physicalmodel/) - Physical model instruments
 - [fof](fof/) - Csound Formant Synthesis [fof-manual](https://csound.com/docs/manual/fof.html)
-- [binary](binary/) - Use a binary number to generate rhythm like with a sequencer 
+- [binary](binary/) - Use a binary number to generate rhythm like with a sequencer
+- [bitcrusher](bitcrusher/) - Bit crusher with live-controlled feedback, resonant low-pass filters, delays and reverb
+- [feedback](feedback/) - Self-oscillating feedback network inspired by Jaap Vink
+- [utilities](utilities/) - Small helper instruments, e.g. sample-and-hold control signals
 
 
 ## Requirements
 
-- [Csound](https://csound.com/) (tested with Csound 6)
+- [Csound](https://csound.com/) 7 (the newer examples use Csound 7 syntax)
 
 ## License
 
