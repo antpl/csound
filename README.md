@@ -20,6 +20,4 @@ A collection of Csound instruments and experiments. The main focus of this repos
 
 ## License
 
- This project is licensed under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html).
-You are free to use, modify, and distribute this software, provided that any derivative works are also licensed
-under the GPL v3. See [LICENSE](LICENSE) for the full terms.
+This project is licensed under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html). You are free to use, modify, and distribute this work, provided that derivative works remain under the same license. Please let the author know if you use the code. See [LICENSE](LICENSE) for the full terms.
